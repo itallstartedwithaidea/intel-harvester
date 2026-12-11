@@ -377,5 +377,10 @@ async def main():
     print("=" * 55)
 
 
-if __name__ == "__main__":
+def cli():
+    """Entry point for the installed `intel-harvester` command."""
     asyncio.run(main())
+
+
+if __name__ == "__main__":
+    cli()

@@ -53,6 +53,8 @@ git clone https://github.com/itallstartedwithaidea/intel-harvester.git
 cd intel-harvester
 pip install -r requirements.txt
 
+# Or install it as a command: pip install ".[full]", then use intel-harvester in place of python harvest.py
+
 # Single domain
 echo "example.com" | python harvest.py - --verbose
 

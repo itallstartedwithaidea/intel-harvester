@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "intel-harvester"
-version = "2.0.0"
+version = "2.0.1"
 description = "Free OSINT domain intelligence tool. Extract emails, names, titles, phones, social profiles & Google Ads intelligence from any domain."
 readme = "README.md"
 license = {text = "MIT"}
@@ -49,3 +49,10 @@ Documentation = "https://github.com/itallstartedwithaidea/intel-harvester/wiki"
 Repository = "https://github.com/itallstartedwithaidea/intel-harvester"
 Issues = "https://github.com/itallstartedwithaidea/intel-harvester/issues"
 Changelog = "https://github.com/itallstartedwithaidea/intel-harvester/blob/main/CHANGELOG.md"
+
+[project.scripts]
+intel-harvester = "harvest:cli"
+
+[tool.setuptools]
+py-modules = ["harvest"]
+packages = ["modules"]

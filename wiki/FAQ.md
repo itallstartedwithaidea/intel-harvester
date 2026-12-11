@@ -42,7 +42,7 @@ The tool finds contact information. How you use it is your responsibility. If se
 
 ## How do I add a new data source?
 
-See [CONTRIBUTING.md](../CONTRIBUTING.md). Each module follows the same pattern:
+See [CONTRIBUTING.md](https://github.com/itallstartedwithaidea/intel-harvester/blob/main/CONTRIBUTING.md). Each module follows the same pattern:
 
 ```python
 class NewModule:

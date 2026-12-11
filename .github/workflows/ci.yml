@@ -48,3 +48,8 @@ jobs:
 
       - name: Verify CLI help
         run: python harvest.py --help
+
+      - name: Verify the installed command
+        run: |
+          pip install .
+          cd / && intel-harvester --help

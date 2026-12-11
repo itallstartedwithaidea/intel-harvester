@@ -2,6 +2,16 @@
 
 All notable changes to intel-harvester will be documented in this file.
 
+## [2.0.1] - 2026-12-10
+
+### Fixed
+- `pip install .` works. It failed before because the build could not tell which folders to include.
+- Broken links on the wiki home page and FAQ.
+
+### Added
+- An `intel-harvester` command after install.
+- CI now installs the package and runs that command.
+
 ## [2.0.0] - 2026-03-08
 
 ### Added
